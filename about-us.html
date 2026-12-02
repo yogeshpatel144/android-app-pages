@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Learn about Daily Tools – Calculator Hub, an Android utility app offering simple and practical calculators for everyday financial, mathematical and daily-life calculations.">
+
+  <title>About Us | Daily Tools – Calculator Hub</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8fafc;
+      color: #334155;
+      line-height: 1.75;
+    }
+
+    .header {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 22px 20px;
+    }
+
+    .header-inner {
+      max-width: 900px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: #2563eb;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    .brand h2 {
+      color: #172554;
+      font-size: 19px;
+    }
+
+    .brand p {
+      color: #64748b;
+      font-size: 13px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .hero {
+      background: #ffffff;
+      padding: 38px 34px;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      color: #172554;
+      font-size: 32px;
+      margin-bottom: 14px;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      color: #64748b;
+      font-size: 16px;
+    }
+
+    .section {
+      background: #ffffff;
+      padding: 28px 30px;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      margin-bottom: 18px;
+    }
+
+    .section h2 {
+      color: #172554;
+      font-size: 20px;
+      margin-bottom: 13px;
+    }
+
+    .section p {
+      margin-bottom: 12px;
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .tool-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 15px;
+      border: 1px solid #e2e8f0;
+      border-radius: 11px;
+      background: #ffffff;
+    }
+
+    .tool-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #eff6ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .tool-card strong {
+      color: #172554;
+      font-size: 14px;
+    }
+
+    .highlight {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 22px;
+      margin-top: 15px;
+    }
+
+    .highlight h3 {
+      color: #172554;
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .highlight p {
+      margin-bottom: 0;
+    }
+
+    .cta {
+      text-align: center;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 30px;
+      margin-bottom: 20px;
+    }
+
+    .cta h2 {
+      color: #172554;
+      margin-bottom: 10px;
+      font-size: 21px;
+    }
+
+    .cta p {
+      color: #64748b;
+      margin-bottom: 18px;
+    }
+
+    .cta a {
+      display: inline-block;
+      background: #2563eb;
+      color: #ffffff;
+      padding: 11px 22px;
+      border-radius: 9px;
+      font-weight: bold;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .cta a:hover {
+      background: #1d4ed8;
+    }
+
+    a {
+      color: #2563eb;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 25px 20px;
+      color: #64748b;
+      font-size: 13px;
+      border-top: 1px solid #e2e8f0;
+      background: #ffffff;
+    }
+
+    .footer a {
+      margin: 0 8px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 22px auto;
+        padding: 0 14px;
+      }
+
+      .hero {
+        padding: 27px 21px;
+      }
+
+      .hero h1 {
+        font-size: 27px;
+      }
+
+      .section {
+        padding: 22px 19px;
+      }
+
+      .tools-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cta {
+        padding: 25px 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">DT</div>
+      <div class="brand">
+        <h2>Daily Tools</h2>
+        <p>Calculator Hub</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h1>About Daily Tools – Calculator Hub</h1>
+      <p>
+        Daily Tools – Calculator Hub is an Android utility application
+        designed to make everyday calculations simple, convenient
+        and accessible. Our goal is to bring useful calculators
+        together in one easy-to-use application.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Who We Are</h2>
+      <p>
+        Daily Tools – Calculator Hub is built around a simple idea:
+        everyday calculations should be quick and easy.
+      </p>
+      <p>
+        Whether you need to calculate a loan EMI, understand GST,
+        estimate SIP returns, calculate a percentage or convert
+        measurements, the app provides practical tools in one place.
+      </p>
+      <p>
+        We focus on a straightforward interface, useful functionality
+        and a convenient experience for Android users.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Our Calculators</h2>
+      <p>
+        The app includes 11 calculators designed for financial,
+        mathematical and everyday calculation needs.
+      </p>
+
+      <div class="tools-grid">
+
+        <div class="tool-card">
+          <div class="tool-icon">🏦</div>
+          <strong>EMI Calculator</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">🧾</div>
+          <strong>GST Calculator</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">📈</div>
+          <strong>SIP Calculator</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">％</div>
+          <strong>Percentage Calculator</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">🏷️</div>
+          <strong>Discount Calculator</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">🎂</div>
+          <strong>Age Calculator</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">⚖️</div>
+          <strong>BMI Calculator</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">📏</div>
+          <strong>Unit Converter</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">📅</div>
+          <strong>Date Calculator</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">🍽️</div>
+          <strong>Tip Calculator</strong>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-icon">🔢</div>
+          <strong>Scientific Calculator</strong>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to make everyday calculations more accessible
+        through a simple and practical mobile experience.
+      </p>
+      <p>
+        We aim to continuously improve the application, refine existing
+        tools and consider useful features based on user feedback.
+      </p>
+
+      <div class="highlight">
+        <h3>Simple. Useful. Convenient.</h3>
+        <p>
+          One application for the calculations you need in everyday life.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Our Approach</h2>
+      <ul style="padding-left: 22px;">
+        <li>Easy-to-use calculator interfaces.</li>
+        <li>Practical tools for everyday requirements.</li>
+        <li>Calculation history and favorites for convenience.</li>
+        <li>Support for multiple languages.</li>
+        <li>Continuous improvements and bug fixes.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Accuracy and Important Information</h2>
+      <p>
+        Our calculators are intended to provide estimates and
+        general calculation assistance.
+      </p>
+      <p>
+        Financial calculations such as EMI and SIP are illustrative
+        estimates and should not be treated as financial advice or
+        guaranteed returns.
+      </p>
+      <p>
+        BMI results are general screening information and are not
+        a medical diagnosis.
+      </p>
+      <p>
+        Users should verify important financial, medical or
+        business-related calculations with an appropriate professional
+        before making decisions.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Privacy and User Support</h2>
+      <p>
+        We respect user privacy and aim to handle app information
+        responsibly. For details about locally stored information,
+        advertising and privacy choices, please read our Privacy Policy.
+      </p>
+      <p>
+        If you experience an issue, have a question or want to suggest
+        a new feature, we welcome your feedback.
+      </p>
+      <p>
+        <a href="./privacy-policy.html">Read our Privacy Policy</a>
+      </p>
+    </section>
+
+    <section class="cta">
+      <h2>We'd Love to Hear From You</h2>
+      <p>
+        Have feedback, questions or suggestions?
+        Get in touch with our support team.
+      </p>
+      <a href="./contact-us.html">Contact Us</a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Daily Tools – Calculator Hub. All rights reserved.</p>
+    <p style="margin-top: 8px;">
+      <a href="./index.html">Privacy Policy</a>
+      <a href="./contact.html">Contact Us</a>
+      <a href="./about.html">About Us</a>
+    </p>
+  </footer>
+
+</body>
+</html>
